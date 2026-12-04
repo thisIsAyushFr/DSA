@@ -294,6 +294,7 @@
 | [1025-divisor-game](https://github.com/thisIsAyushFr/DSA/tree/master/1025-divisor-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/thisIsAyushFr/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/thisIsAyushFr/DSA/tree/master/1344-angle-between-hands-of-a-clock) |
+| [1518-water-bottles](https://github.com/thisIsAyushFr/DSA/tree/master/1518-water-bottles) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/thisIsAyushFr/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/thisIsAyushFr/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3360-stone-removal-game](https://github.com/thisIsAyushFr/DSA/tree/master/3360-stone-removal-game) |
@@ -357,6 +358,7 @@
 |  |
 | ------- |
 | [0289-game-of-life](https://github.com/thisIsAyushFr/DSA/tree/master/0289-game-of-life) |
+| [1518-water-bottles](https://github.com/thisIsAyushFr/DSA/tree/master/1518-water-bottles) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/thisIsAyushFr/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/thisIsAyushFr/DSA/tree/master/3360-stone-removal-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/thisIsAyushFr/DSA/tree/master/3477-fruits-into-baskets-ii) |
