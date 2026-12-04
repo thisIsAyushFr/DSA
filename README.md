@@ -291,6 +291,7 @@
 | [0441-arranging-coins](https://github.com/thisIsAyushFr/DSA/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/thisIsAyushFr/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/thisIsAyushFr/DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1025-divisor-game](https://github.com/thisIsAyushFr/DSA/tree/master/1025-divisor-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/thisIsAyushFr/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/thisIsAyushFr/DSA/tree/master/1344-angle-between-hands-of-a-clock) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/thisIsAyushFr/DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -306,6 +307,7 @@
 | ------- |
 | [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Calm-ayush/DSA/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/thisIsAyushFr/DSA/tree/master/1025-divisor-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -314,6 +316,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/thisIsAyushFr/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0264-ugly-number-ii](https://github.com/thisIsAyushFr/DSA/tree/master/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/Calm-ayush/DSA/tree/master/0392-is-subsequence) |
+| [1025-divisor-game](https://github.com/thisIsAyushFr/DSA/tree/master/1025-divisor-game) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/thisIsAyushFr/DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3458-select-k-disjoint-special-substrings](https://github.com/thisIsAyushFr/DSA/tree/master/3458-select-k-disjoint-special-substrings) |
 | [3693-climbing-stairs-ii](https://github.com/thisIsAyushFr/DSA/tree/master/3693-climbing-stairs-ii) |
@@ -508,6 +511,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/thisIsAyushFr/DSA/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -516,4 +520,5 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/thisIsAyushFr/DSA/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
