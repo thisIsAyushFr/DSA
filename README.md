@@ -286,6 +286,7 @@
 | [0168-excel-sheet-column-title](https://github.com/Calm-ayush/DSA/tree/master/0168-excel-sheet-column-title) |
 | [0264-ugly-number-ii](https://github.com/thisIsAyushFr/DSA/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Calm-ayush/DSA/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Calm-ayush/DSA/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/thisIsAyushFr/DSA/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/thisIsAyushFr/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -303,6 +304,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Calm-ayush/DSA/tree/master/0319-bulb-switcher) |
 ## Dynamic Programming
 |  |
@@ -498,4 +500,20 @@
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/thisIsAyushFr/DSA/tree/master/1357-apply-discount-every-n-orders) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thisIsAyushFr/DSA/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
