@@ -74,6 +74,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/thisIsAyushFr/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1833-maximum-ice-cream-bars](https://github.com/Calm-ayush/DSA/tree/master/1833-maximum-ice-cream-bars) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/thisIsAyushFr/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2301-match-substring-after-replacement](https://github.com/thisIsAyushFr/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Calm-ayush/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/thisIsAyushFr/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/thisIsAyushFr/DSA/tree/master/2747-count-zero-request-servers) |
@@ -175,6 +176,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/thisIsAyushFr/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Calm-ayush/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Calm-ayush/DSA/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2301-match-substring-after-replacement](https://github.com/thisIsAyushFr/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/thisIsAyushFr/DSA/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Calm-ayush/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2747-count-zero-request-servers](https://github.com/thisIsAyushFr/DSA/tree/master/2747-count-zero-request-servers) |
@@ -220,6 +222,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/thisIsAyushFr/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/thisIsAyushFr/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/thisIsAyushFr/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/thisIsAyushFr/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/thisIsAyushFr/DSA/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/thisIsAyushFr/DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/thisIsAyushFr/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -424,6 +427,7 @@
 | ------- |
 | [0796-rotate-string](https://github.com/thisIsAyushFr/DSA/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/thisIsAyushFr/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2301-match-substring-after-replacement](https://github.com/thisIsAyushFr/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Euclidean Algorithm
 |  |
 | ------- |
