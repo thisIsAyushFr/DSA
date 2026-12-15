@@ -73,6 +73,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/thisIsAyushFr/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/thisIsAyushFr/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1833-maximum-ice-cream-bars](https://github.com/Calm-ayush/DSA/tree/master/1833-maximum-ice-cream-bars) |
+| [1992-find-all-groups-of-farmland](https://github.com/thisIsAyushFr/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/thisIsAyushFr/DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2301-match-substring-after-replacement](https://github.com/thisIsAyushFr/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Calm-ayush/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -465,6 +466,7 @@
 | [0101-symmetric-tree](https://github.com/thisIsAyushFr/DSA/tree/master/0101-symmetric-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/thisIsAyushFr/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/thisIsAyushFr/DSA/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/thisIsAyushFr/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/thisIsAyushFr/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
@@ -472,6 +474,7 @@
 | [0101-symmetric-tree](https://github.com/thisIsAyushFr/DSA/tree/master/0101-symmetric-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/thisIsAyushFr/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/thisIsAyushFr/DSA/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/thisIsAyushFr/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -481,6 +484,7 @@
 | ------- |
 | [0289-game-of-life](https://github.com/thisIsAyushFr/DSA/tree/master/0289-game-of-life) |
 | [1267-count-servers-that-communicate](https://github.com/thisIsAyushFr/DSA/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/thisIsAyushFr/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Divide and Conquer
 |  |
 | ------- |
